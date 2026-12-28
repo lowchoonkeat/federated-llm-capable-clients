@@ -1,0 +1,538 @@
+{
+  "per_prompt": {
+    "G1": {
+      "prompt": "G1",
+      "lr": 0.0003,
+      "rounds": 1,
+      "f1": 0.3952625105689759,
+      "lr_edge": false,
+      "rounds_edge": true
+    },
+    "G2": {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 1,
+      "f1": 0.3641652585312794,
+      "lr_edge": false,
+      "rounds_edge": true
+    }
+  },
+  "prompt": "G1",
+  "failed": {},
+  "dev_scores": [
+    {
+      "prompt": "G1",
+      "lr": 0.0001,
+      "rounds": 1,
+      "f1": 0.34957883526120853
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0001,
+      "rounds": 2,
+      "f1": 0.3863120561816176
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0001,
+      "rounds": 5,
+      "f1": 0.3872569999176093
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0001,
+      "rounds": 20,
+      "f1": 0.3533340045012029
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0001,
+      "rounds": 50,
+      "f1": 0.3196299556024838
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0001,
+      "rounds": 100,
+      "f1": 0.30002470070731035
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0001,
+      "rounds": 200,
+      "f1": 0.2882278632670893
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0003,
+      "rounds": 1,
+      "f1": 0.3952625105689759
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0003,
+      "rounds": 2,
+      "f1": 0.38351065621152075
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0003,
+      "rounds": 5,
+      "f1": 0.3614269160884715
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0003,
+      "rounds": 20,
+      "f1": 0.31494849207860176
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0003,
+      "rounds": 50,
+      "f1": 0.29288695870155773
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0003,
+      "rounds": 100,
+      "f1": 0.2857948809266392
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.0003,
+      "rounds": 200,
+      "f1": 0.27867571733063573
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 1,
+      "f1": 0.37250862184665817
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 2,
+      "f1": 0.34927634154260645
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 5,
+      "f1": 0.3158957551602121
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 20,
+      "f1": 0.28801766604204965
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 50,
+      "f1": 0.2781045153029595
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 100,
+      "f1": 0.27681365506819083
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 200,
+      "f1": 0.27784855473152115
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 1,
+      "f1": 0.3360977781991082
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 2,
+      "f1": 0.31338230758410146
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 5,
+      "f1": 0.28212511386399175
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 20,
+      "f1": 0.28386268492258154
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 50,
+      "f1": 0.2810225358090938
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 100,
+      "f1": 0.29424697001765165
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 200,
+      "f1": 0.2783342558146027
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0001,
+      "rounds": 1,
+      "f1": 0.32690388654834335
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0001,
+      "rounds": 2,
+      "f1": 0.338925559131268
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0001,
+      "rounds": 5,
+      "f1": 0.36115160850474365
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0001,
+      "rounds": 20,
+      "f1": 0.3461225992422151
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0001,
+      "rounds": 50,
+      "f1": 0.32101778286429955
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0001,
+      "rounds": 100,
+      "f1": 0.3165240072736338
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0001,
+      "rounds": 200,
+      "f1": 0.3124548675473675
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0003,
+      "rounds": 1,
+      "f1": 0.3495450172262389
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0003,
+      "rounds": 2,
+      "f1": 0.3603314190924957
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0003,
+      "rounds": 5,
+      "f1": 0.35832741357099773
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0003,
+      "rounds": 20,
+      "f1": 0.3183103601426814
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0003,
+      "rounds": 50,
+      "f1": 0.3139236324079619
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0003,
+      "rounds": 100,
+      "f1": 0.31235860355011447
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.0003,
+      "rounds": 200,
+      "f1": 0.3116463646200861
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 1,
+      "f1": 0.3641652585312794
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 2,
+      "f1": 0.34840740103305673
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 5,
+      "f1": 0.32529897228554683
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 20,
+      "f1": 0.31281989246727887
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 50,
+      "f1": 0.30749148179402325
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 100,
+      "f1": 0.31028648027098493
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 200,
+      "f1": 0.307740851715943
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 1,
+      "f1": 0.3393831270583899
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 2,
+      "f1": 0.32387232602620075
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 5,
+      "f1": 0.3154798538572045
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 20,
+      "f1": 0.30995371829040874
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 50,
+      "f1": 0.3153906588791316
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 100,
+      "f1": 0.31454564112219324
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 200,
+      "f1": 0.30738543320254513
+    }
+  ],
+  "partial_selected": {
+    "FED-S": {
+      "lr": 0.003,
+      "rounds": 100
+    },
+    "LOCAL-S": {
+      "lr": 0.001,
+      "rounds": 200
+    }
+  },
+  "model": {
+    "name": "microsoft/Phi-4-mini-instruct",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "dtype": "float16"
+  },
+  "hashes": {
+    "SECOND_LLM_PLAN.md": "2b25c1070f66bbe931af9dc372567167a3ebe5adc0e607a4b8b5cf0fd0e4fe60",
+    "scripts/second_llm.py": "f5568517d794f0c3fc65e4f9e9308f59aebc04b44da3fd5d1ed9b3fafc9d418d",
+    "scripts/second_llm_report.py": "7bbab5ceee3a75dec60e39e6ea6d71a6720259690e6a61c26fa665231e9e1576",
+    "scripts/partial.py": "6327c013d4435fcb751cce0ab417f4e85a9fdb6eb0b11ce2946ee4b90971c9fa",
+    "scripts/partial_report.py": "25eadc606708bd3eca6fc7fbdc196bcc38eaec5d31b975706e7cf7289da41781",
+    "scripts/server_gen.py": "cf000a6042657225e2100b412876dffb3c711b0e4f5805a0929f51e90afb886c",
+    "scripts/server_gen_report.py": "a1917212dec5f71e2ac280ff92bacb154cd7a61f383fd7970572c38e234d73a5",
+    "scripts/distill.py": "6871ee854e78d8059b3bca6ffa77f32c22589d331d1cad0e47b0c7ff48697be5",
+    "scripts/distill_report.py": "70ace0c1a29579ae1fe2d3822642d4cd77287b62b0506691306ab73953f2b143",
+    "scripts/control_two_call.py": "6f4b362a28e5aec7eb88d3bdb26389f88325d77c921be56470f3a52021f293a8",
+    "scripts/control_two_call_report.py": "d45bf8e74d0ce7956d95232f34de24309dfba5bc14f4e736d44b8dadabf45bbf",
+    "scripts/round3.py": "0952f4b6927cdd47ea31d566ab51ee3f76e60fc4491f034c6e9ece7922e01c7e",
+    "src": "56ce583a3586e6dffcdda590480aa6d20370b129d64c2ab1a6eedf332f2e8b02",
+    "results_partial/tables/lt_p1.csv": "3e762737edb5b42325d9b2006fa2c83456109dd07378b024b01f1dd99bf0e086",
+    "results_partial/llm/lt_p1_COT128.npz": "1a90d1e244c3f55e03b0fcbc7cc9cc7dea5455e7c9d8bab9c21f766c2ccfbe72",
+    "results_partial/tables/lt_p2.csv": "b639d0e6914049adf438f30511cd9639ed06685a941842eeeaf1da85fbed3ec8",
+    "results_partial/llm/lt_p2_COT128.npz": "d3a365e19fcb33e4f0be090ff0fddf806991b03d17d5e323a2531a027b67f431",
+    "results_partial/selected.json": "22cc305808194b83f953078bd5c8742a64f701518ac7fab82664b5b222764fa6",
+    "results_partial/summary.csv": "ff66b47315b2718104ad32e2cd8e9e6d9ed409121792564b70e9ef30b86844e0",
+    "results_partial/PARTIAL.md": "72db0cc13318d85e6b4edd29e7e9574c29a0ea79c73695a3a783c3c5b9edac61",
+    "results_server_gen/selected.json": "83824a6c2a197b80b66a568d6636c1d92b19f05020a0ff5ad3095f97b2f57bb8",
+    "results_server_gen/summary.csv": "e2c96ff461affa965396537489013d49bc00bcf272dc9540f63253a919a14766",
+    "results_server_gen/SERVER_GEN.md": "170acf5680071391e4229a339326b4d3d8feb8b8e7ecc72ce307b4f362ffa7d3",
+    "lt_dev rows": "2474270971",
+    "llm/counts_G1_r0.json": "af91eba06000b4522442bac53af8d2bbdcfabd28f187272117b90dccae22e7e4",
+    "llm/counts_G1_r1.json": "837f8a8fbadd3f2dc7a378f53be558e41a912177d413463d3e419e633ad52a56",
+    "llm/counts_G1_r2.json": "ff953fc08aced16febaf5e2c1af83fbe036da7fada10c48402a981d0ce6bfc46",
+    "llm/counts_G1_r3.json": "586b8d8e5313f90b65b43ec14235db77bc9d90c7f1cc266371d1c2514602e78d",
+    "llm/counts_G1_r4.json": "d49649d4847972a01a06619e5b9f80d5c4a033291bfb96670c5874a621374f11",
+    "llm/counts_G2_r0.json": "2b927fdb9fc6d5e9fc8e9f3a0e74b57537e91d6259a4688953aeec801eb536b8",
+    "llm/counts_G2_r1.json": "1a83c95987d063fcae45f07dfca0c11b529b52396019b3f496ae1bafca2fe3d1",
+    "llm/counts_G2_r2.json": "04a329b5b35ca5bc75dc176af7e4e5a0bba19f66651e4d3b85e6d327f04ea1a3",
+    "llm/counts_G2_r3.json": "9f88664dc4fa7370c548b94e28d2394e47e7c7569edc7bb7fcea93574332ae12",
+    "llm/counts_G2_r4.json": "de16312f275adc2c95c75b3e59e468b6964e145b148cce6b978360537dc41b78",
+    "llm/examples.json": "8daaf8a3d9578dc76a9d34333a9a0329bc405fd1d7cb75bc4607f170601c2dec",
+    "llm/examples_raw.json": "7797aaabaacf47fe52ed121626f763ad247ba9dfaa4b13ffc2f2a762e210d15f",
+    "llm/format_check.json": "145b9f536da817414c1d6c7e63281003e8e8950f1fbfd34d34327c12180a7d10",
+    "llm/raw_G1_r0_c0.json": "aae5ee44fc8e20b4db96100494af6f3fb43f627fc8b1686c0bda96ecbd8673c2",
+    "llm/raw_G1_r0_c1.json": "c9b3986b9c6913470fe2c26fddc884300124831fb0d91322cca5b2d939364086",
+    "llm/raw_G1_r0_c2.json": "0f45b1677d7d5564daed9ee0177301131c9586e7e283759d0ee13e57f8a4654b",
+    "llm/raw_G1_r0_c3.json": "af229364a240f8c1e59fa52d206f4f860d783a19cb931cc9b8804928f7cd2018",
+    "llm/raw_G1_r0_c4.json": "a228f38e96fbd739f80b762e9c768e4237cc5bdbf92d3c5809c23ad984c33a33",
+    "llm/raw_G1_r0_c5.json": "c9466810adc8791c0d1b460e71d0da371021693c407fb6efdf8b711b9e73dd10",
+    "llm/raw_G1_r0_c6.json": "1ee6df74b4d94e1cb408cc33ab070fbfc29a9be50b452ae0c35467d04ceca025",
+    "llm/raw_G1_r0_c7.json": "77ad80efabf268cde3793241eea40c78a8c6c4b0b225e87d58797b62116b60b9",
+    "llm/raw_G1_r0_c8.json": "948560b2c54eb24c57ffc7d7c703d374e4523ddc7ef2ccef3357662a0e7b616a",
+    "llm/raw_G1_r0_c9.json": "4ce236cbeceba945d51104b409bfc93bafab23f14221003c20ef3f3bb0f2874e",
+    "llm/raw_G1_r1_c0.json": "f65391c3be7abce4d32778c84721eecf5f9027febdd64d447397c9806f6e19b9",
+    "llm/raw_G1_r1_c1.json": "2b981c9da66bcc89c1073aa227433e3cbc66d3f1cd09d10de07931cea1460baf",
+    "llm/raw_G1_r1_c2.json": "5d257f47912b6d7458db572291aa072e1904ef1a94f4c322312ca9dee1d71a0a",
+    "llm/raw_G1_r1_c3.json": "90007a12c6fbe8a879a3915b5e51936a392d75391206e4c7c804faa0266965e3",
+    "llm/raw_G1_r1_c4.json": "828b45ba34f1dfba16fefcc36b0679849a56f063a85f559892f71a18332bdf9a",
+    "llm/raw_G1_r1_c5.json": "cb08eabbb625445e1489cd2d0ed68497107c1b58d20562f1df01669b03ec3e3d",
+    "llm/raw_G1_r1_c6.json": "2f7d51ea5189ec48f0af12f3b815c563d0d2f67b73f24d040c16a497c6a29633",
+    "llm/raw_G1_r1_c7.json": "dd62ae00282e8b645ba3bb8019bc09f26e218fb86a264ec9c7e65eb6dc9d394a",
+    "llm/raw_G1_r1_c8.json": "8978718b5e02503b5b9b56f5da2ea0d3ada4e639ab4960ff6ec327c1a0bd0f8e",
+    "llm/raw_G1_r1_c9.json": "7124d70325a95e540a34e78869c9e1bfe3eaa54d2d73db6fe2e3bbec730e4600",
+    "llm/raw_G1_r2_c0.json": "a3114724a3a4f970922d508fec4edde56681734e676e8f7915dc4502a870aeb8",
+    "llm/raw_G1_r2_c1.json": "a921f430bfae90a57068710efe2029654ddc5427cb204f2421e86a8d0af2e0b4",
+    "llm/raw_G1_r2_c2.json": "b9fbbbc51255bd516b2c2a88c32ab662ab73a5102631678cba27167e230ac879",
+    "llm/raw_G1_r2_c3.json": "0b167b3a2336b5fbf0eb2d940f32a5a721fd6afa8e11611fdec47d439e6515db",
+    "llm/raw_G1_r2_c4.json": "caa98807f78de7b7c54bed30649f47c68bc94c1a2b30f4020b9f9e9de3d665ca",
+    "llm/raw_G1_r2_c5.json": "49e4c5709ba11cb63f42e6a3b8dfce40de2182c23a38481f514ee7ad51c189a3",
+    "llm/raw_G1_r2_c6.json": "5a4dbd9ace7c49b124a7e67f725128df12c8d34632582cddcd1e9377a438767a",
+    "llm/raw_G1_r2_c7.json": "2653cd9fa56df75eb2337c5dbd449ea66bddb53f53410b20cabe3f7fa9b01a8f",
+    "llm/raw_G1_r2_c8.json": "fae12fbb5859b78722a10f870a93faae9cb39144f686f8c1aef1565d8c1fa306",
+    "llm/raw_G1_r2_c9.json": "423c521c72a37e085921eb9664b004dc49ac905912491ee3af93e09f58342ae1",
+    "llm/raw_G1_r3_c0.json": "687f3f663ae117d19c783075d8eec82fd0dda545f802221ef4b2eb1658aa67d9",
+    "llm/raw_G1_r3_c1.json": "f8cf3b2bd66832a73e2dc14c5695c0ed7a41b3a2bec3d81f7c482ac86acd3207",
+    "llm/raw_G1_r3_c2.json": "dfb348b1dd938d0f0e3afd42672d23ef69501298bf4b9babbed09dd489ac814f",
+    "llm/raw_G1_r3_c3.json": "ea4eea987bb5218fcb266fcf171eb8f5110986f311b19a9c4e0acc41a2b8e6e4",
+    "llm/raw_G1_r3_c4.json": "1da4d2898c2fbfe02fb81ee0d7dfdbdb564ecb8dae2e9295f93db031769e410d",
+    "llm/raw_G1_r3_c5.json": "62ae3c1ec338eba5f3522da9848f6e81ad1cedd9de631e63401a1555e0d2ccac",
+    "llm/raw_G1_r3_c6.json": "6c1014146e0422da5d950cd426ed96a32602141f0eb929a23c1fcbb4415bc8cf",
+    "llm/raw_G1_r3_c7.json": "81ce96d6863fa2e16350bcf42a65d6e579a0b74153888111861299d483e7958e",
+    "llm/raw_G1_r3_c8.json": "0eb16004c03f7e77490ea00a59d819a409c024e5aef53d0b70bb6983511bb7ce",
+    "llm/raw_G1_r3_c9.json": "53de1c750fcec692727c4c6136320e64793083ead1427d1aa098860da001b27b",
+    "llm/raw_G1_r4_c0.json": "d5d803c644184cd9bbf2cde5d7d77d0f3e9ef23f8c956693057f5ab78e900e7b",
+    "llm/raw_G1_r4_c1.json": "9036b0ac75a983fd795e22545a0d0baa6a6cb227e8fa5995c21f6bf505bbade4",
+    "llm/raw_G1_r4_c2.json": "b41a16149cf8b139f572d466f8ae69cce7b891c5a7e1228a9f59abc0c90c8c6b",
+    "llm/raw_G1_r4_c3.json": "b9a66bcc250f1a65de226faf00c3a044c09aafc8812dcffa4346026ddfdcc79c",
+    "llm/raw_G1_r4_c4.json": "05b2e5043302255f1eb22d04963e6ba8d5dfcfac5a676fd5db6d8c626d088e61",
+    "llm/raw_G1_r4_c5.json": "7fabf0965611dd317dd01fab8ab0113cb076f0a863c3df7195afa1fb029f8813",
+    "llm/raw_G1_r4_c6.json": "77e24a67097b11ba03056f562ad68a328558c9197460cd1095c41cc0ea053b28",
+    "llm/raw_G1_r4_c7.json": "d1fd2cf29f784c6ca3b6b27c6aa072e0e1f9b202464f0637d0fee675009bc79e",
+    "llm/raw_G1_r4_c8.json": "959043fd18cfa9902a859eccf62db4003013dbb4bc5a8be61ae6a930b188a1b6",
+    "llm/raw_G1_r4_c9.json": "1786e956223bff75033875d84e5cb84bc4c5831c926c27c2dd5a8d8d8d8c0cf8",
+    "llm/raw_G2_r0_c0.json": "f0e4c1961d4d7cb5742ea5d0e4fd029e55b9445bab87a0befc25c2ce20ba6448",
+    "llm/raw_G2_r0_c1.json": "d7352574a05540a6db4533fda25e2df7985629ea9e9ba34cbf229fa619b39942",
+    "llm/raw_G2_r0_c2.json": "42aa82582953a3752c8d85ca2be9cba33afe5fbe7c430fc8bf0f7597a482e8bb",
+    "llm/raw_G2_r0_c3.json": "761596c18442235bb12f5e4624ae5285a02bd44ff2fdbe30b2fc24ddcd343dc0",
+    "llm/raw_G2_r0_c4.json": "df64588d8a12a5c29087f90d9cb47dafff5b69a142d60e42b57fcfeb4281f3a5",
+    "llm/raw_G2_r0_c5.json": "0b7e1161faa95847c83488b05ffc2976d6e1d681ffa735b379e09c1f1a335c70",
+    "llm/raw_G2_r0_c6.json": "70a3d1060616f5fc95c72f5fac399dba4c06c86f0d7c7606d224b89950d2a551",
+    "llm/raw_G2_r0_c7.json": "1e38f93bcd51fbd89b18c2a875f4c8ded8a4a0258375c540ffe7b892efb1d78d",
+    "llm/raw_G2_r0_c8.json": "6f3ab177765483529afe60b354f12f68ae7f1603ce3745a05cc353f5a5209d2a",
+    "llm/raw_G2_r0_c9.json": "580e0f10687981796938d5fb767c4262ab33f3ceca965e22c51b51dcc9d6aea0",
+    "llm/raw_G2_r1_c0.json": "e0f00bac5014c29d266eff33dbdbaf4822cebbd110d867d11ac74e53d530f72b",
+    "llm/raw_G2_r1_c1.json": "354b0b7869d1a0525a8f9b66f836247eb7dcf42770f5cdb0968e7efa8ebb4fbb",
+    "llm/raw_G2_r1_c2.json": "ec74b9edb27f24f2d240763a2f62f9e3570340c49988ba619f0925ed58c8c959",
+    "llm/raw_G2_r1_c3.json": "b85f48d087a135214eb4b5bff6389683c841ffe0f610df0bf68d00efe8800607",
+    "llm/raw_G2_r1_c4.json": "ffde00a8694dcb2b61ab911358f62feaf29b6dec940ce887a3ece51d7d76b828",
+    "llm/raw_G2_r1_c5.json": "313e02d547e4629645848c7851266015058b9409c73a95c93b7382ee2f0aba56",
+    "llm/raw_G2_r1_c6.json": "5745764eedfa649227b7457b80835898bd83f827df595017e52e3b57657ebbb3",
+    "llm/raw_G2_r1_c7.json": "5f2a783078d7acadc7c762602b7fe4021a9941b1c541ce73a1063c787cd78d24",
+    "llm/raw_G2_r1_c8.json": "0e85af2faffb0139201871b2a1bb368c0a85486987cc644dfb2ff755c6a2f9bd",
+    "llm/raw_G2_r1_c9.json": "41ea01e22dddcaf3c85ba2b4ec521e3aec75cd6b806c7f3bb5a0f6728ed3f3c5",
+    "llm/raw_G2_r2_c0.json": "bbf920c0e5cee04e520437bb446d551d28bd313978651312a5e4e339566dfcf0",
+    "llm/raw_G2_r2_c1.json": "5ae85d8431efdac1f3984ecad8f4063442ea118be019508544ea79c3440e089d",
+    "llm/raw_G2_r2_c2.json": "3581bc91860f8249b8f069ad5bd85ca99ec2a6c904750a1a5186f29a044416ed",
+    "llm/raw_G2_r2_c3.json": "5244efd24b86b59b2b92a2873b9399cc1c37d68932550b6f9fbc113c279d6b45",
+    "llm/raw_G2_r2_c4.json": "d164caeb6439bf32b608a46c13eac266fd9c5b1b555ef28295e547d298dc1f44",
+    "llm/raw_G2_r2_c5.json": "4c6c34b09242cc320e349c7d86fc5815b489b545300a76130a8dc279684d127d",
+    "llm/raw_G2_r2_c6.json": "a2d0fbf51af2c47f4cff1bb320d3c028216a1fae79af9bd6836fa3f8938c06b3",
+    "llm/raw_G2_r2_c7.json": "a4b5244d0deb124fa357a06a7d598f71d0e20ecadd969cb78047fe1a6683b27e",
+    "llm/raw_G2_r2_c8.json": "b4433fe500289f5f179d07d2a6504cf7d73769325a0fea60e46fe045d4f89d38",
+    "llm/raw_G2_r2_c9.json": "e2d5d9130519775a2d305b8c7b529c504b42c216e5cf6e58c43a14e0efa22e90",
+    "llm/raw_G2_r3_c0.json": "7758e5a4b87f8f439a7a39275df5f15c29f81788f0dde3a02c813552e758e0c4",
+    "llm/raw_G2_r3_c1.json": "1ec7efc3438b61de6dbba5f2b85ade4290e0585d14c3266af16ce1e3d81a844e",
+    "llm/raw_G2_r3_c2.json": "0b72028fab5fea38678039f2f3579feeeac62a3de58bd724ce51bb2babc86789",
+    "llm/raw_G2_r3_c3.json": "7e3fed8a5ab42905e886e1f8e93d3f34924fd73d3a18719555f0abdc92b666a9",
+    "llm/raw_G2_r3_c4.json": "9959db6a77f6c4e45adb28c3cdb8407ff10b627670a9608cf7909719b045b806",
+    "llm/raw_G2_r3_c5.json": "6b48134a1dbc212e59845f40baf909deb03ae25878862656eb5b682e8edad94e",
+    "llm/raw_G2_r3_c6.json": "d7ea6b6028ebdcb7b0e8499f41d5c0849991bfdc9974148f3bebfa5e229b2f60",
+    "llm/raw_G2_r3_c7.json": "018afec4a12cb3f68e9e87d6072f6e714652b5b0ac00394491e7b03412ab12a0",
+    "llm/raw_G2_r3_c8.json": "1762569361e94aaee3b79b47a12ec83233c31efa051345d1bf3836f4cf870c7d",
+    "llm/raw_G2_r3_c9.json": "a02412abf834395cba2c4daf0f04913cbf1c1e1b7e51f1b1f88e30d7dda5132a",
+    "llm/raw_G2_r4_c0.json": "4d98d83801d84d146dd4ffb61006d42aa0e752ea59c546d3fdbb3f07493a1b61",
+    "llm/raw_G2_r4_c1.json": "4d95895609df57b9b3287c495a4e623d4e0b584c36bfea27548b9587cc68cea5",
+    "llm/raw_G2_r4_c2.json": "cebb89f8b22d10707e99b43be518ba7f53752f06a5253b506755a32e4c1aec7e",
+    "llm/raw_G2_r4_c3.json": "cd518fa84bef01b6de8af935a5e2db206518e5ce9fc540099071d05358a7ea3d",
+    "llm/raw_G2_r4_c4.json": "9ca84b6b63fec9aeb404b1790a50c259975ec19b18dd13a1592546a0268df6b6",
+    "llm/raw_G2_r4_c5.json": "5207a8f8e9544a0c6aa409fafe42b7d8455d5486c0f162180a29ca0063d85513",
+    "llm/raw_G2_r4_c6.json": "d6a3581fa74a91f43b99f28fd3970614e15530d16fc09ca6426e0f942685acad",
+    "llm/raw_G2_r4_c7.json": "228916e77181fccb50c9adc1ca63f833ce97d15636c210a6b74e1eaa7b07c169",
+    "llm/raw_G2_r4_c8.json": "c14571a593ada5193cde8951bd75c6d5964eb3283cb829367ac7fae5c4024157",
+    "llm/raw_G2_r4_c9.json": "7c656b1ffbc2ce36885a106161d5d7571a58c52dbcce97a77e7069458576ca65",
+    "llm/syn_G1_r0.json": "a7d00ef91ec2ff6226d1e826061dd5015cb038f82302c7506b18440ebf54a01f",
+    "llm/syn_G1_r1.json": "611eff9dcf9e8e3c54851b1e9ace25d47ecf9f5eb4792046ca1d8cc5b18d33c7",
+    "llm/syn_G1_r2.json": "54191899d396ac61a40076e6ab2d0846de0b11332bd52d359780e8fece55c68b",
+    "llm/syn_G1_r3.json": "fcb4e79085bfdb5bc1d545ee7c8fc3798692c2fb7cbdbe95136f147262b3eb01",
+    "llm/syn_G1_r4.json": "21d97b3e25acf7e6a53d3e3935f838cb1c966e7b84ff39fedad1329dd48ba7b8",
+    "llm/syn_G2_r0.json": "a56d38729594c72ad562484024bee11e706f1611d960b74465e7caa06e301034",
+    "llm/syn_G2_r1.json": "3b0f5419d9b10922c28e5bbcb0bdff6fb40185add7ed4cc7f739678b326b2686",
+    "llm/syn_G2_r2.json": "447116665a8df9367d80926afb20a3e67d32f8dc508507d4e1ff538f7b6d6462",
+    "llm/syn_G2_r3.json": "aa07a4e2c79a542fbc896bbe28499d4f096fee669b841ae25f729bae1eb34fb1",
+    "llm/syn_G2_r4.json": "5f3be92cb99f47797bc7ef39a6b7ba08e5882c396211647b1c811452ae180d67",
+    "preds/dev_*": "2acac13eef5c483533ce7f0ae50b856e48fbb0e6edf230848b63647494bb3335",
+    "weights/model-00001-of-00002.safetensors": "bc703090b63eda16f639fa4de7ac54635c23105ab1da2f6ec4d3403151d38ee6",
+    "weights/model-00002-of-00002.safetensors": "7ff79b9d2d31076bac2663393451f6530f4fc8ca49b09002116c92c373dba983",
+    "snapshot/added_tokens.json": "d4f2aceb0f20b71dd1f4bcc7e052e4412946bf281840b8f83d39f259571af486",
+    "snapshot/config.json": "ac65d86061d3d0d704ee2511fd0eb8713ef19eb6eedba17c3080a4165d5b933b",
+    "snapshot/generation_config.json": "3e3f48753753f92d2b958679151861d4fd7bf26e4dfc41fd47056116c4914dcd",
+    "snapshot/LICENSE": "fa8235e5b48faca34e3ca98cf4f694ef08bd216d28b58071a1f85b1d50cb814d",
+    "snapshot/merges.txt": "856ce61180bb689282eed6b3a6838bb1f438399be23aefe9d20eb379791fb4ad",
+    "snapshot/model.safetensors.index.json": "613a98d5e5716ca96fa75931abedc9c5a5d95f488ce4d62df71e639fe3ac6c59",
+    "snapshot/special_tokens_map.json": "aff38493227d813e29fcf8406e8e90062f1f031aa47d589325e9c31d89ac7cc3",
+    "snapshot/tokenizer.json": "382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea",
+    "snapshot/tokenizer_config.json": "9c9b6bc0c94d95f69f826c41069a3e8b387ac3ced89601d201886e99240ac9db",
+    "snapshot/vocab.json": "6cb65a857824fa6615bb1782d95d882617a8bbce1da0317118586b36f39e98bd"
+  },
+  "frozen_at": "2026-12-28 12:31:18"
+}

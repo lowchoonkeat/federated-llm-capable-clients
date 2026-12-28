@@ -1,0 +1,16 @@
+{
+ "rows": 24,
+ "split_tokens_identical": 24,
+ "max_label_prob_diff": 0.07555919885635376,
+ "mean_label_prob_diff": 0.024847611784934998,
+ "argmax_same": 22,
+ "greedy_identical": 4,
+ "greedy_mean_common_prefix": 0.4705664424148523,
+ "second_call_argmax_same": 21,
+ "inv_freq_dtype": "torch.float32",
+ "inv_freq_max_rel_diff": 0.0,
+ "max_label_tokens": 199,
+ "max_generation_prompt_tokens": 94,
+ "max_new_tokens": 768,
+ "rope_limit": 4096
+}

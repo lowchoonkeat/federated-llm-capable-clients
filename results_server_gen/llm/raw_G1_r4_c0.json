@@ -1,0 +1,92 @@
+{
+ "prompt": "G1",
+ "rep": 4,
+ "call": 0,
+ "seed": 8400,
+ "template": "List 30 different example bank transaction descriptions for the category \"{}\". One per line, no numbering.",
+ "batches": [
+  16
+ ],
+ "outputs": [
+  {
+   "class": "Education",
+   "text": "Auto insurance premium payment  \nCollege tuition fee payment  \nStudent loan payment  \nUniversity enrollment fee  \nOnline course enrollment fee  \nCampus event ticket purchase  \nBookstore purchase for academic use  \nLibrary membership fee  \nLanguage learning platform subscription  \nSchool supplies purchase  \nCampus housing deposit  \nDegree completion fee  \nStudent activity fee  \nCareer services fee  \nStudy abroad program fee  \nExtracurricular activity fee  \nGraduation ceremony fee  \nAcademic probation fee  \nSchool counseling service fee  \nEducational software subscription  \nUniversity research fee  \nStudent health insurance payment  \nCampus parking fee  \nEducational grant payment  \nScholarship disbursement  \nTuition reimbursement payment  \nStudent travel expense reimbursement  \nAcademic credit fee  \nSchool registration fee  \nEducational materials purchase",
+   "ended": true
+  },
+  {
+   "class": "Entertainment",
+   "text": "Movie theater ticket  \nConcert ticket  \nStreaming service subscription  \nGaming console purchase  \nVideo game purchase  \nStreaming service monthly fee  \nEvent ticket (sports, music, etc.)  \nClub membership (e.g., gym, restaurant)  \nEntertainment venue visit  \nDining out for entertainment  \nLive performance ticket  \nMusic streaming service  \nOnline course enrollment  \nEntertainment app subscription  \nCinema membership  \nTheater pass  \nStreaming service daily usage  \nEntertainment magazine subscription  \nTheme park admission  \nEntertainment software purchase  \nEntertainment event participation  \nEntertaining video rental  \nEntertainment-related online purchase  \nEntertainment package deal  \nEntertainment service fee  \nEntertainment event ticket  \nEntertainment-related travel expense  \nEntertainment content purchase  \nEntertainment service charge  \nEntertainment venue service fee",
+   "ended": true
+  },
+  {
+   "class": "Groceries",
+   "text": "Alaska Airlines flight ticket purchase  \nAmazon Prime membership renewal  \nApple Watch charging station rental  \nAuto insurance premium payment  \nBicycle rental for weekend use  \nBike helmet purchase  \nBike lock purchase  \nBike rack installation  \nBike tire replacement  \nBike wheel replacement  \nBike chain lubricant purchase  \nBike seat cushion purchase  \nBike stand purchase  \nBike stand rental  \nBike stand installation  \nBike stand maintenance  \nBike stand replacement  \nBike stand cleaning  \nBike stand repair  \nBike stand storage  \nBike stand delivery  \nBike stand pickup  \nBike stand return  \nBike stand exchange  \nBike stand warranty extension  \nBike stand accessory purchase  \nBike stand accessory rental  \nBike stand accessory installation  \nBike stand accessory replacement  \nBike stand accessory repair",
+   "ended": true
+  },
+  {
+   "class": "Healthcare",
+   "text": "Account credit for medical service fee  \nPayment for inpatient hospital stay  \nOutpatient clinic visit charge  \nDental procedure payment  \nPrescription medication reimbursement  \nPhysical therapy session fee  \nChiropractic treatment charge  \nLab test and diagnostic service  \nEmergency room visit coverage  \nHealth insurance claim processing  \nHealthcare provider reimbursement  \nWellness and preventive care payment  \nHealth insurance co-payment  \nHealthcare service discount applied  \nMedical supply and equipment payment  \nHealthcare facility admission fee  \nReimbursement for mental health counseling  \nHealthcare service tax deduction  \nHealth insurance premium payment  \nHealthcare service charge adjustment  \nMedical insurance claim submission  \nHealthcare service fee adjustment  \nHealth insurance claim approval  \nHealthcare service charge refund  \nHealthcare service credit adjustment  \nHealth insurance claim reversal  \nHealthcare service charge reversal  \nHealth insurance claim adjustment  \nHealthcare service fee refund  \nHealth insurance claim correction  \nHealthcare service charge correction",
+   "ended": true
+  },
+  {
+   "class": "Income",
+   "text": "Bank Deposit - Salary  \nSalary Payment  \nWage Income  \nMonthly Paycheck  \nDirect Deposit from Employer  \nEmployer Payroll Deposit  \nRegular Salary Deposit  \nPaycheck Direct Deposit  \nMonthly Income from Job  \nWage Income Received  \nEmployer Salary Transfer  \nPayroll Deposit to Account  \nMonthly Income Payment  \nSalary Received via Direct Deposit  \nWage Income Transfer  \nEmployer Salary Payment  \nDirect Deposit of Salary  \nMonthly Wage Income  \nPaycheck Deposit into Account  \nSalary Income Received  \nWage Payment from Employer  \nEmployer Salary Transfer  \nPayroll Income Deposit  \nMonthly Salary Payment  \nWage Income from Job  \nEmployer Direct Deposit of Salary  \nPaycheck Income Received  \nSalary Income via Direct Deposit  \nWage Payment to Account  \nEmployer Salary Deposit  \nMonthly Wage Income Transfer",
+   "ended": true
+  },
+  {
+   "class": "Insurance",
+   "text": "Auto insurance premium payment  \nHome insurance renewal payment  \nLife insurance policy payment  \nHealth insurance deductible payment  \nDisability insurance premium  \nProperty insurance claim payment  \nTravel insurance coverage payment  \nRental car insurance payment  \nCar insurance policy renewal  \nHomeowners insurance payment  \nPet insurance premium  \nBusiness insurance coverage  \nLife insurance premium payment  \nFire insurance policy payment  \nHealth insurance co-payment  \nInsurance claim settlement  \nInsurance policy cancellation fee  \nInsurance premium adjustment  \nInsurance policy cancellation  \nInsurance claim reimbursement  \nInsurance premium refund  \nInsurance policy renewal  \nInsurance claim processing fee  \nInsurance policy cancellation fee  \nInsurance premium payment  \nInsurance claim submission  \nInsurance policy update  \nInsurance premium payment  \nInsurance claim adjustment  \nInsurance policy transfer fee",
+   "ended": true
+  },
+  {
+   "class": "Mortgage",
+   "text": "Auto loan payment  \nMortgage principal and interest  \nMortgage insurance payment  \nMortgage escrow payment  \nMortgage payment - principal  \nMortgage payment - interest  \nMortgage payment - taxes  \nMortgage payment - insurance  \nMortgage payment - other  \nMortgage refinance payment  \nMortgage payment - monthly  \nMortgage payment - quarterly  \nMortgage payment - annual  \nMortgage payment - variable rate  \nMortgage payment - fixed rate  \nMortgage payment - adjustable rate  \nMortgage payment - loan servicing  \nMortgage payment - loan origination  \nMortgage payment - loan closing  \nMortgage payment - loan amortization  \nMortgage payment - loan payoff  \nMortgage payment - loan modification  \nMortgage payment - loan consolidation  \nMortgage payment - loan restructuring  \nMortgage payment - loan refinancing  \nMortgage payment - loan transfer  \nMortgage payment - loan payoff in full  \nMortgage payment - loan prepayment  \nMortgage payment - loan payment due  \nMortgage payment - loan payment reminder  \nMortgage payment - loan payment confirmation",
+   "ended": true
+  },
+  {
+   "class": "Personal Care",
+   "text": "Auto insurance payment  \nHaircut service  \nTooth cleaning and polishing  \nDental check-up and cleaning  \nHair dye and styling  \nBeauty salon visit  \nMassage therapy session  \nSpa day treatment  \nNail polish and manicure  \nHair straightening service  \nEyeglass prescription and fitting  \nContact lens solution refill  \nEyelash tinting service  \nHaircut and styling  \nNail art and design  \nFacial massage and treatment  \nHaircut and trim  \nHaircut and color treatment  \nHaircut and styling  \nHaircut and haircut  \nHaircut and hair cut  \nHaircut and hair cutting  \nHaircut and hair cutting  \nHaircut and hair cutting  \nHaircut and hair cutting  \nHaircut and hair cutting  \nHaircut and hair cutting  \nHaircut and hair cutting  \nHaircut and hair cutting",
+   "ended": true
+  },
+  {
+   "class": "Rent",
+   "text": "Apartment rent payment  \nMonthly housing rental fee  \nRental property payment  \nRent for furnished apartment  \nMonthly rent for studio apartment  \nRental charge for office space  \nRent for commercial property  \nTenant payment for apartment  \nMonthly rent for condo  \nRental payment for suburban home  \nRent for vacation home  \nRent for rental car  \nMonthly rent for apartment in city  \nRental payment for townhouse  \nRent for apartment in downtown area  \nMonthly rent for apartment complex  \nRental payment for luxury apartment  \nRent for rental unit  \nMonthly rent for apartment in suburbs  \nRental charge for apartment  \nRent for short-term rental property  \nMonthly rent for condo unit  \nRental payment for apartment in downtown  \nRent for apartment in metropolitan area  \nMonthly rent for rental home  \nRental payment for apartment in city center  \nRent for apartment in urban area  \nMonthly rent for apartment in neighborhood  \nRental payment for apartment in residential area  \nRent for apartment in suburban neighborhood",
+   "ended": true
+  },
+  {
+   "class": "Restaurants",
+   "text": "Alaska Airlines Flight 234 – Passenger Fare  \nAlaska Airlines Flight 234 – Security Fee  \nAlaska Airlines Flight 234 – Fuel Surcharge  \nAlaska Airlines Flight 234 – Airport Tax  \nAlaska Airlines Flight 234 – Baggage Handling Fee  \nAlaska Airlines Flight 234 – Catering Service  \nAlaska Airlines Flight 234 – Inflight Meal  \nAlaska Airlines Flight 234 – Inflight Snack  \nAlaska Airlines Flight 234 – Airport Parking  \nAlaska Airlines Flight 234 – Ground Handling  \nAlaska Airlines Flight 234 – Airport Transfer  \nAlaska Airlines Flight 234 – Hotel Booking  \nAlaska Airlines Flight 234 – Airport Taxi  \nAlaska Airlines Flight 234 – Airport Shuttle  \nAlaska Airlines Flight 234 – Airport Parking Fee  \nAlaska Airlines Flight 234 – Airport Terminal Fee  \nAlaska Airlines Flight 234 – Airport Baggage Tag  \nAlaska Airlines Flight 234 – Airport Security Check  \nAlaska Airlines Flight 234 – Airport Customs  \nAlaska Airlines Flight 234 – Airport Immigration  \nAlaska Airlines Flight 234 – Airport Departure Tax  \nAlaska Airlines Flight 234 – Airport Arrival Tax  \nAlaska Airlines Flight 234 – Airport Baggage Reclaim  \nAlaska Airlines Flight 234 – Airport Baggage Transfer  \nAlaska Airlines Flight 234 – Airport Baggage Handling  \nAlaska Airlines Flight 234 – Airport Baggage Storage  \nAlaska Airlines Flight 234 – Airport Baggage Delivery  \nAlaska Airlines Flight 234 – Airport Baggage Pickup  \nAlaska Airlines Flight 234 – Airport Baggage Reclaim Fee  \nAlaska Airlines Flight 234 – Airport Baggage Reclaim Tax  \nAlaska Airlines Flight 234 – Airport Baggage Reclaim Service",
+   "ended": true
+  },
+  {
+   "class": "Shopping",
+   "text": "Airlines ticket purchased  \nOnline grocery delivery  \nClothing store purchase  \nElectronics online shopping  \nBook online purchase  \nClothing online purchase  \nHome goods online shopping  \nFitness equipment online purchase  \nBeauty product online purchase  \nToys online purchase  \nGourmet food online purchase  \nOutdoor gear online purchase  \nPet supplies online purchase  \nMusic online purchase  \nMovie streaming subscription  \nOnline game purchase  \nE-commerce fashion purchase  \nOnline travel booking  \nOnline food delivery  \nOnline pharmacy purchase  \nOnline magazine subscription  \nOnline course purchase  \nOnline software license  \nOnline event ticket purchase  \nOnline car purchase  \nOnline car service  \nOnline car insurance  \nOnline car maintenance  \nOnline car rental",
+   "ended": true
+  },
+  {
+   "class": "Subscription",
+   "text": "Auto insurance premium payment  \nMonthly streaming service fee  \nSaaS platform subscription charge  \nOnline course enrollment fee  \nNews subscription renewal  \nFitness app monthly membership  \nCloud storage service payment  \nMusic streaming subscription  \nE-commerce platform subscription  \nVideo conferencing service fee  \nBook club subscription renewal  \nCybersecurity software payment  \nGaming platform monthly fee  \nEmail marketing service charge  \nPodcast subscription payment  \nAccounting software subscription  \nLegal consultation service fee  \nVirtual assistant subscription  \nEvent ticketing service payment  \nFitness program membership  \nOnline therapy session subscription  \nLanguage learning platform fee  \nTravel booking service charge  \nFitness trainer subscription  \nOnline coaching service payment  \nE-learning platform subscription  \nDigital magazine subscription  \nOnline community membership fee  \nMobile app subscription renewal",
+   "ended": true
+  },
+  {
+   "class": "Transfer",
+   "text": "Airline ticket payment  \nUtility bill payment  \nRent payment  \nLoan repayment  \nCredit card payment  \nGift card purchase  \nSubscription service payment  \nInsurance premium payment  \nReal estate payment  \nCar loan payment  \nEducation fee payment  \nMedical bill payment  \nDebit card purchase  \nE-commerce order payment  \nOnline service payment  \nMobile phone bill payment  \nGas bill payment  \nElectricity bill payment  \nWater bill payment  \nInternet service payment  \nHotel stay payment  \nTravel expense payment  \nEvent ticket payment  \nFood delivery payment  \nFurniture purchase  \nVehicle registration payment  \nProperty tax payment  \nPet service payment  \nCharity donation  \nTravel insurance payment  \nHome maintenance payment",
+   "ended": true
+  },
+  {
+   "class": "Transportation",
+   "text": "Auto insurance payment  \nTire rotation service  \nCar wash and detailing  \nFuel purchase at gas station  \nRoad trip rental car fee  \nPublic transportation fare  \nBus ticket purchase  \nTrain ticket purchase  \nRental car return fee  \nRental car deposit refund  \nCar maintenance and repair  \nParking garage charges  \nTolls on highways  \nAirport parking fee  \nRental car cleaning fee  \nCar loan payment  \nCar registration fee  \nAuto maintenance service  \nCar detailing and cleaning  \nTire pressure check and adjustment  \nCar wax and polish service  \nCar battery replacement  \nCar brake pad replacement  \nCar engine oil change  \nCar alignment service  \nCar suspension repair  \nCar exhaust system service  \nCar windshield replacement  \nCar seat cover replacement  \nCar dashboard cleaning service  \nCar interior cleaning service",
+   "ended": true
+  },
+  {
+   "class": "Travel",
+   "text": "Airfare purchase  \nHotel booking  \nTravel insurance payment  \nPlane ticket booking  \nTrain ticket purchase  \nBus ticket payment  \nRental car reservation  \nAccommodation deposit  \nTravel agency fee  \nTour package payment  \nFlight upgrade cost  \nAirport transfer service  \nTravel visa application  \nTravel permit payment  \nTours and activities booking  \nAccommodation cancellation fee  \nTravel contingency fund  \nTravel expense reimbursement  \nInternational travel fee  \nTravel security deposit  \nTravel booking processing fee  \nTravel cancellation insurance  \nTravel advisory fee  \nTravel advisory service  \nTravel document processing  \nTravel advisory consultation  \nTravel advisory report  \nTravel advisory subscription  \nTravel advisory newsletter  \nTravel advisory webinar  \nTravel advisory manual",
+   "ended": true
+  },
+  {
+   "class": "Utilities",
+   "text": "Electricity bill  \nWater bill  \nGas bill  \nInternet service fee  \nPhone service charge  \nCable TV subscription  \nHome security system payment  \nUtility deposit  \nWater and sewer charges  \nTrash and recycling collection fee  \nPublic transportation pass  \nLibrary card fee  \nParking meter payment  \nLaundry facility charge  \nCable TV monthly fee  \nHome insurance premium  \nInternet data usage fee  \nPhone minutes used  \nCable TV service charge  \nHome security monthly fee  \nWater and electricity bill  \nGas and electricity bill  \nInternet and phone bill  \nPublic transport monthly pass  \nLibrary membership fee  \nParking garage payment  \nLaundry service charge  \nHome maintenance fee  \nUtility company deposit  \nWater and sewage charges",
+   "ended": true
+  }
+ ]
+}

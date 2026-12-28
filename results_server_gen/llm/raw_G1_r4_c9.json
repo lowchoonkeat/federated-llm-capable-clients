@@ -1,0 +1,92 @@
+{
+ "prompt": "G1",
+ "rep": 4,
+ "call": 9,
+ "seed": 8409,
+ "template": "List 30 different example bank transaction descriptions for the category \"{}\". One per line, no numbering.",
+ "batches": [
+  16
+ ],
+ "outputs": [
+  {
+   "class": "Education",
+   "text": "Account payment for university tuition  \nPayment for online course enrollment  \nRefund for partially completed course  \nStudent loan repayment  \nPayment for college textbooks  \nFee for academic advising session  \nPayment for lab fees  \nTuition payment for semester  \nPayment for student activity fees  \nPayment for college sports registration  \nRefund for unused academic credit  \nPayment for online learning platform  \nFee for student services office  \nPayment for academic integrity program  \nPayment for college housing fees  \nTuition payment for summer session  \nPayment for course materials subscription  \nFee for academic counseling services  \nPayment for college parking permit  \nRefund for overpaid tuition  \nPayment for academic credit transfer  \nFee for student orientation program  \nPayment for college health services  \nTuition payment for academic year  \nPayment for student ID renewal  \nFee for academic probation counseling  \nPayment for college meal plan  \nRefund for academic credit withdrawal  \nPayment for college transportation services",
+   "ended": true
+  },
+  {
+   "class": "Entertainment",
+   "text": "Movie ticket purchase  \nConcert ticket purchase  \nStreaming service subscription  \nVideo game purchase  \nEntertainment website payment  \nMovie streaming service fee  \nMusic streaming service fee  \nOnline gaming service payment  \nCinema hall admission  \nLive event ticket  \nTheme park admission  \nSports event ticket  \nEntertainment app subscription  \nEntertainment content rental  \nEntertainment magazine subscription  \nEntertainment newsletter payment  \nEntertainment podcast subscription  \nEntertainment event ticket  \nEntertainment venue admission  \nEntertainment software purchase  \nEntertainment course enrollment  \nEntertainment membership fee  \nEntertainment event pass  \nEntertainment club membership  \nEntertainment content download  \nEntertainment platform fee  \nEntertainment service charge  \nEntertainment event registration  \nEntertainment experience booking  \nEntertainment package payment",
+   "ended": true
+  },
+  {
+   "class": "Groceries",
+   "text": "Agricultural products purchased  \nBulk grocery delivery service  \nCoupon used for grocery purchase  \nDairy products and eggs bought  \nFrozen food items delivered  \nGrocery store credit card transaction  \nHealth and beauty products purchased  \nImported food items bought  \nMeal kit delivery service  \nOrganic grocery items purchased  \nPet food and supplies bought  \nProduce and fresh fruits purchased  \nSnack and candy items bought  \nSpecialty grocery items purchased  \nSupermarket shopping trip  \nSundry grocery items purchased  \nTakeout food delivery service  \nTropical fruits and vegetables bought  \nUnprocessed food items purchased  \nVegetable and salad items bought  \nWine and spirits purchased  \nCanned goods and beverages bought  \nCereal and breakfast items purchased  \nDry goods and pantry staples bought  \nEggs and dairy products purchased  \nFruit and juice items bought  \nFrozen meals and ready-to-eat food  \nGrocery delivery service fee paid  \nGrocery store loyalty card purchase  \nHousehold cleaning supplies bought",
+   "ended": true
+  },
+  {
+   "class": "Healthcare",
+   "text": "Account balance adjusted for healthcare insurance premium payment  \nMedical supply purchase for outpatient care  \nHospital admission fee charged to account  \nPhysician visit charges for primary care  \nDental procedure cost covered by health plan  \nPrescription medication reimbursement  \nOutpatient surgery charge processed  \nHealth insurance co-payment for lab test  \nMedical equipment rental fee  \nReimbursement for emergency room visit  \nHealth plan deductible adjustment  \nCharges for mental health counseling session  \nDiagnostic imaging service charge  \nHealthcare provider rebate processed  \nHealth insurance claim settlement  \nMedicare Part B co-insurance payment  \nHealth plan premium refund issued  \nPhysician office visit reimbursement  \nCharges for physical therapy session  \nHealth insurance premium adjustment  \nMedical equipment purchase for home use  \nHealth plan deductible payment  \nReimbursement for nursing home care  \nHealth insurance claim denied and reversed  \nHealthcare provider payment adjustment  \nMedicare Part D co-insurance payment  \nHealth insurance premium payment processed  \nReimbursement for home health aide services  \nHealth plan co-insurance adjustment  \nHealthcare provider rebate adjustment",
+   "ended": true
+  },
+  {
+   "class": "Income",
+   "text": "Bank Loan Repayment  \nInvestment Income  \nRental Property Income  \nFreelance Services Payment  \nPart-Time Job Earnings  \nBonus Payment  \nDividend Income  \nInterest from Savings Account  \nGovernment Grant Received  \nRefund from Tax Authority  \nSales Commission  \nSide Hustle Earnings  \nOnline Course Revenue  \nFreelance Contract Payment  \nRetirement Account Distribution  \nChild Support Payment  \nAlimony Income  \nBusiness Profit Distribution  \nSelling Used Assets  \nInheritance Money  \nSponsorship Payment  \nRoyalty Income  \nGrant for Startup  \nVacation Pay  \nPerformance Bonus  \nCommission from Sales  \nIncome from Real Estate  \nInvestment Returns  \nSales Tax Refund  \nArtistic Performance Fee",
+   "ended": true
+  },
+  {
+   "class": "Insurance",
+   "text": "Auto insurance premium payment  \nHealth insurance coverage renewal  \nLife insurance policy payment  \nHomeowners insurance premium  \nCar insurance deductible payment  \nDisaster recovery insurance claim  \nTravel insurance claim submission  \nHealth insurance co-payment  \nLife insurance policy cancellation  \nAuto insurance claim adjustment  \nHome insurance policy renewal  \nPet insurance premium payment  \nIdentity theft insurance claim  \nHealth insurance premium payment  \nTerm life insurance payment  \nProperty insurance claim filing  \nHealth insurance claim processing  \nAuto insurance claim settlement  \nHome insurance claim approval  \nTravel insurance premium payment  \nHealth insurance deductible payment  \nLife insurance claim review  \nHome insurance policy cancellation  \nAuto insurance claim investigation  \nHealth insurance claim denial  \nLife insurance premium payment  \nProperty insurance premium payment  \nTravel insurance claim adjustment  \nHealth insurance claim submission  \nAuto insurance policy renewal  \nHome insurance claim settlement",
+   "ended": true
+  },
+  {
+   "class": "Mortgage",
+   "text": "Auto loan payment  \nMortgage principal and interest  \nMortgage interest only  \nMortgage payment – principal and interest  \nMortgage payment – escrow  \nMortgage payment – property tax  \nMortgage payment – insurance  \nMortgage payment – HOA fees  \nMortgage payment – late fee  \nMortgage payment – refinancing  \nMortgage payment – adjustment  \nMortgage payment – principal only  \nMortgage payment – interest only  \nMortgage payment – payment in full  \nMortgage payment – payment plan  \nMortgage payment – payment adjustment  \nMortgage payment – payment deferral  \nMortgage payment – payment modification  \nMortgage payment – payment transfer  \nMortgage payment – payment consolidation  \nMortgage payment – payment split  \nMortgage payment – payment override  \nMortgage payment – payment reminder  \nMortgage payment – payment confirmation  \nMortgage payment – payment receipt  \nMortgage payment – payment request  \nMortgage payment – payment authorization  \nMortgage payment – payment approval  \nMortgage payment – payment cancellation  \nMortgage payment – payment reversal",
+   "ended": true
+  },
+  {
+   "class": "Personal Care",
+   "text": "Grocery store purchase  \nHaircut service  \nToothbrush purchase  \nShampoo and conditioner  \nHair dye service  \nMassage therapy  \nNail polish purchase  \nSkin care product  \nHair clipper purchase  \nHair straightener  \nFace mask treatment  \nToothpaste and toothbrush  \nHair styling service  \nNail art service  \nHair coloring service  \nSkincare serum purchase  \nHair clip purchase  \nHair straightening service  \nNail clipper purchase  \nHair comb purchase  \nHair clip purchase  \nHair straightener purchase  \nHair clipper service  \nNail polish remover  \nHair styling tools  \nHair clip purchase  \nHair clipper service  \nHair straightener service  \nHair clip purchase  \nHair clipper purchase",
+   "ended": true
+  },
+  {
+   "class": "Rent",
+   "text": "Auto Rent Payment  \nRent for Apartment in City Center  \nMonthly Rent Payment  \nRental Property Payment  \nRent for Office Space  \nRent for Commercial Space  \nRental Housing Payment  \nRental Unit Payment  \nMonthly Rent Expense  \nRent for Studio Apartment  \nRental Agreement Payment  \nRent for Condominium  \nRental Property Monthly Fee  \nRent for Residential Unit  \nRental Housing Expense  \nMonthly Rent Charge  \nRent for Apartment Complex  \nRental Property Maintenance Fee  \nRent for Office Building  \nRental Space Payment  \nMonthly Rent for Apartment  \nRent for Residential Complex  \nRental Unit Maintenance Charge  \nRent for Commercial Office  \nRental Property Management Fee  \nMonthly Rent for Condominium  \nRent for Office Space  \nRental Property Security Deposit  \nRent for Apartment Lease  \nRental Housing Security Deposit",
+   "ended": true
+  },
+  {
+   "class": "Restaurants",
+   "text": "- Dining at a local café  \n- Restaurant meal at night  \n- Lunch at a chain restaurant  \n- Dinner at a fine dining establishment  \n- Fast food meal at a drive-thru  \n- Restaurant reservation for a group  \n- Eating out at a family-owned restaurant  \n- Dinner at a sushi restaurant  \n- Coffee and dessert at a café  \n- Restaurant visit for a special occasion  \n- Takeout from a pizza place  \n- Restaurant meal with friends  \n- Dining at an Italian restaurant  \n- Restaurant outing with coworkers  \n- Late-night food delivery  \n- Restaurant meal for a birthday  \n- Eating at a burger joint  \n- Restaurant visit for a business meeting  \n- Dinner at a Mexican restaurant  \n- Restaurant meal at a hotel  \n- Eating out at a Thai restaurant  \n- Restaurant outing with family  \n- Dinner at a steakhouse  \n- Restaurant meal at a picnic location  \n- Eating at a salad bar  \n- Restaurant visit for a date night  \n- Dinner at a Korean restaurant  \n- Restaurant meal with a group of friends  \n- Eating at a dessert shop  \n- Restaurant visit for a wedding reception  \n- Dinner at a Japanese restaurant  \n- Restaurant outing for a weekend getaway",
+   "ended": true
+  },
+  {
+   "class": "Shopping",
+   "text": "Auto insurance payment  \nElectricity bill payment  \nHome mortgage payment  \nRent payment  \nCredit card payment  \nPhone bill payment  \nInternet service payment  \nGas bill payment  \nGrocery store purchase  \nClothing store purchase  \nElectronics store purchase  \nBookstore purchase  \nDepartment store purchase  \nGift card purchase  \nSubscription service payment  \nBeauty salon service  \nFitness center membership  \nRestaurant meal  \nCoffee shop purchase  \nBakery purchase  \nLaundry service  \nCar maintenance service  \nTravel booking fee  \nMovie theater purchase  \nEvent ticket purchase  \nDining out expense  \nPersonal care product purchase  \nToy store purchase  \nGift purchase  \nMiscellaneous retail purchase  \nFitness class payment",
+   "ended": true
+  },
+  {
+   "class": "Subscription",
+   "text": "Auto insurance renewal  \nMonthly streaming service payment  \nGym membership fee  \nNews subscription service  \nOnline course enrollment  \nMusic streaming subscription  \nSoftware subscription renewal  \nEmail marketing platform subscription  \nCloud storage service payment  \nFitness tracking app subscription  \nE-learning platform membership  \nDigital magazine subscription  \nOnline counseling service  \nMonthly cybersecurity software  \nSubscription to a financial newsletter  \nVideo streaming service renewal  \nPodcast subscription service  \nOnline event ticketing subscription  \nMonthly fitness program  \nSoftware as a service (SaaS) payment  \nSubscription to a travel magazine  \nOnline therapy session subscription  \nMonthly travel insurance  \nDigital library subscription  \nStreaming TV service payment  \nSubscription to a food blog  \nOnline tutoring service  \nMonthly health and wellness platform  \nE-commerce subscription box  \nSubscription to a sports news outlet",
+   "ended": true
+  },
+  {
+   "class": "Transfer",
+   "text": "Auto Payment - Electricity Bill  \nAuto Payment - Water Bill  \nAuto Payment - Internet Service  \nAuto Payment - Cable TV  \nAuto Payment - Gas Utility  \nAuto Payment - Phone Bill  \nAuto Payment - Insurance Premium  \nAuto Payment - Loan Repayment  \nAuto Payment - Credit Card Payment  \nAuto Payment - Property Tax  \nTransfer to Friend or Family  \nTransfer to Business Account  \nTransfer to Investment Account  \nTransfer to Savings Account  \nTransfer to Checking Account  \nTransfer to Online Service  \nTransfer to Online Merchant  \nTransfer to Freelancer  \nTransfer to Vendor  \nTransfer to Service Provider  \nTransfer to Online Store  \nTransfer to Escrow Account  \nTransfer to Trust Account  \nTransfer to Loan Account  \nTransfer to Investment Fund  \nTransfer to Retirement Account  \nTransfer to Debt Repayment  \nTransfer to Gift Card Purchase  \nTransfer to Payroll Account  \nTransfer to Business Expense  \nTransfer to Personal Expense",
+   "ended": true
+  },
+  {
+   "class": "Transportation",
+   "text": "Auto insurance payment  \nCar rental fee  \nFuel purchase  \nTire replacement  \nCar maintenance service  \nRoad toll payment  \nParking garage fee  \nPublic transportation pass  \nBus ticket  \nTrain ticket  \nTaxi ride  \nUber ride  \nLyft ride  \nRide-sharing service  \nVehicle registration fee  \nCar wash service  \nTire pressure check  \nOil change service  \nBrake pad replacement  \nWheel alignment  \nEngine tune-up  \nCar detailing  \nAuto body repair  \nVehicle inspection  \nGas station payment  \nFuel card transaction  \nCar loan payment  \nVehicle depreciation fee  \nTraffic violation payment  \nLicense plate fee  \nCar insurance premium",
+   "ended": true
+  },
+  {
+   "class": "Travel",
+   "text": "Airfare purchase  \nHotel booking  \nTravel insurance payment  \nPlane ticket  \nTrain ticket  \nBus ticket  \nTourist visa fee  \nTravel agency fee  \nAccommodation deposit  \nTravel advisory fee  \nInternational call charges  \nTravel contingency fund  \nTravel credit card payment  \nTravel-related bank charge  \nTravel booking platform fee  \nTravel expense reimbursement  \nTravel service subscription  \nTravel package payment  \nTravel permit fee  \nTravel document processing  \nTravel insurance premium  \nTravel-related ATM fee  \nTravel booking cancellation fee  \nTravel expense loan payment  \nTravel-related currency conversion fee  \nTravel service subscription renewal  \nTravel advisory subscription  \nTravel-related foreign exchange fee  \nTravel expense reimbursement processing  \nTravel-related bank transfer fee  \nTravel service membership fee",
+   "ended": true
+  },
+  {
+   "class": "Utilities",
+   "text": "Electricity bill  \nWater bill  \nGas bill  \nTelephone bill  \nInternet service bill  \nCable television bill  \nHome security system fee  \nUtility deposit  \nWater and sewer service charge  \nTrash and recycling service fee  \nPublic transportation pass  \nUtility company service fee  \nElectricity and gas combined bill  \nWater and electricity bill  \nTelephone and internet bill  \nCable and satellite service charge  \nHome maintenance service fee  \nUtility payment plan payment  \nWater and sewage service charge  \nElectricity and water bill  \nInternet and phone service fee  \nTV and streaming service charge  \nUtility company monthly charge  \nHome energy service fee  \nWater and gas service bill  \nTelephone service payment  \nInternet and cable service fee  \nUtility deposit refund  \nWater and electricity combined bill  \nGas and electricity service charge",
+   "ended": true
+  }
+ ]
+}

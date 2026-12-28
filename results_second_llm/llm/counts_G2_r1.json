@@ -1,0 +1,82 @@
+{
+ "Education": {
+  "before": 215,
+  "unique": 212,
+  "kept": 200
+ },
+ "Entertainment": {
+  "before": 196,
+  "unique": 196,
+  "kept": 196
+ },
+ "Groceries": {
+  "before": 209,
+  "unique": 206,
+  "kept": 200
+ },
+ "Healthcare": {
+  "before": 263,
+  "unique": 263,
+  "kept": 200
+ },
+ "Income": {
+  "before": 229,
+  "unique": 210,
+  "kept": 200
+ },
+ "Insurance": {
+  "before": 192,
+  "unique": 192,
+  "kept": 192
+ },
+ "Mortgage": {
+  "before": 182,
+  "unique": 182,
+  "kept": 182
+ },
+ "Personal Care": {
+  "before": 188,
+  "unique": 184,
+  "kept": 184
+ },
+ "Rent": {
+  "before": 193,
+  "unique": 193,
+  "kept": 193
+ },
+ "Restaurants": {
+  "before": 188,
+  "unique": 187,
+  "kept": 187
+ },
+ "Shopping": {
+  "before": 213,
+  "unique": 211,
+  "kept": 200
+ },
+ "Subscription": {
+  "before": 222,
+  "unique": 218,
+  "kept": 200
+ },
+ "Transfer": {
+  "before": 169,
+  "unique": 169,
+  "kept": 169
+ },
+ "Transportation": {
+  "before": 206,
+  "unique": 205,
+  "kept": 200
+ },
+ "Travel": {
+  "before": 211,
+  "unique": 211,
+  "kept": 200
+ },
+ "Utilities": {
+  "before": 215,
+  "unique": 212,
+  "kept": 200
+ }
+}

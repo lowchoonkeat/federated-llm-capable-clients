@@ -1,0 +1,117 @@
+{
+ "dtype": "float16",
+ "finite": true,
+ "rows": 24,
+ "split_tokens_identical": 24,
+ "tied_top2_rows": 0,
+ "max_label_prob_diff": 0.008637547492980957,
+ "mean_label_prob_diff": 0.0034865953493863344,
+ "argmax_same": 24,
+ "greedy_identical": 22,
+ "greedy_mean_common_prefix": 0.9623015873015873,
+ "second_call_argmax_same": 24,
+ "inv_freq_dtype": "torch.float32",
+ "inv_freq_max_rel_diff": 0.0,
+ "max_label_tokens": 199,
+ "max_generation_prompt_tokens": 94,
+ "max_new_tokens": 768,
+ "rope_limit": 4096,
+ "g2_seed": 9999,
+ "g2_ended": 1,
+ "g2_lines": {
+  "Education": 21,
+  "Entertainment": 19,
+  "Groceries": 30,
+  "Healthcare": 0,
+  "Income": 12,
+  "Insurance": 17,
+  "Mortgage": 12,
+  "Personal Care": 16,
+  "Rent": 20,
+  "Restaurants": 26,
+  "Shopping": 60,
+  "Subscription": 17,
+  "Transfer": 22,
+  "Transportation": 21,
+  "Travel": 16,
+  "Utilities": 18
+ },
+ "g2_first_lines": {
+  "Education": [
+   "[debit] EDUCATION INSTITUTE OF LAKEWOOD 123456789 01/15/2023 Purchase of online courses - $200.00 AE12345 TX",
+   "[credit] HIGHER LEARNING ACADEMY 987654321 02/10/2023 Payment received for tutoring services - $150.00 AL67890 NY",
+   "[debit] TEACHING RESOURCE CENTER 555666777 03/22/2023 Purchase of teaching materials - $75.00 CG11223 FL"
+  ],
+  "Entertainment": [
+   "[debit] 1234 Entertainment World LLC - March 5, 2023, City: Los Angeles, CA, Amount: $50.00, Reference: RE123456789",
+   "[credit] 5678 Global Distribution Co. - March 10, 2023, City: New York, NY, Amount: $75.00, Reference: RE987654321",
+   "[debit] 9101 Movie Magic Inc. - March 15, 2023, City: Chicago, IL, Amount: $120.00, Reference: RE456789012"
+  ],
+  "Groceries": [
+   "[debit] ABC Stores - Groceries 01/01/2023 $ 150.00",
+   "[debit] Fresh Market - Groceries 01/02/2023 $ 200.00",
+   "[debit] Grocery Giant - Groceries 01/03/2023 $ 120.00"
+  ],
+  "Healthcare": [],
+  "Income": [
+   "[debit] NET10 GLOBAL INC / 12345-67890 / 123 Main Street, Dallas, TX 75201 / 01/15/2023 / PAYID4567 / NET10 GLOBAL INC / 1234567890123456 / NET10 PAYMENT / 12.34",
+   "[debit] AMAZON.COM / 98765-43210 / 987 Amazon Way, Seattle, WA 98101 / 01/16/2023 / PAYID65432 / AMAZON.COM / 9876543210987654 / AMAZON / 23.45",
+   "[debit] WALT DISNEY WORLD / 13579-24680 / 135 Main Street, Orlando, FL 32801 / 01/17/2023 / PAYID54321 / WALT DISNEY WORLD / 1234567890123456 / DISNEY / 45.67"
+  ],
+  "Insurance": [
+   "[debit] PAYMENT PROCESSED: INSUREGUARD INC, 1234 W MAIN ST, SURREY, CA, REF: INS-2023-001, AMOUNT: $250.00, DATE: 2023-04-05",
+   "[credit] INSURANCE PREMIUM PAYMENT, PHOENIX LIFE, REF: PHX-2023-002, AMOUNT: $250.00, DATE: 2023-04-05",
+   "[debit] INSURANCE PREMIUM, SUREFLORETS LIFE, REF: SFL-2023-003, AMOUNT: $100.00, DATE: 2023-04-06"
+  ],
+  "Mortgage": [
+   "[debit] BANK OF AMERICA 123 Main St. 001-12-3456789-01 REF 987654321. AMEX Payment Processor, CITY, WA, 01/15/2023, $2,000.00 MORTGAGE REF #987654321-01.",
+   "[credit] WELLS FARGO 456 High St. 987-65-43210-21 REF 1234567890. CHASE PAYMENT PRO 2019-03-15, $2,000.00 MORTGAGE REF #987654321-01.",
+   "[debit] FIRST NATIONAL BANK 789 Elm St. 456-78-90123-45 REF 987654321-10. PAYPal Payment Processor, CITY, TX, 01/20/2023, $2,000.00 MORTGAGE REF #987654321-01."
+  ],
+  "Personal Care": [
+   "[debit] Bank of America, May 5, 2023, 04:00, 100.00, 123456789, 4567 Main St, San Francisco, CA, 94107, B003",
+   "[credit] CVS Pharmacy, May 6, 2023, 08:30, 20.75, 987654321, 890 Broadway, Boston, MA, 02115, P123",
+   "[debit] Walgreens, May 7, 2023, 09:15, 45.99, 987654320, 123 Elm St, New York, NY, 10001, C456"
+  ],
+  "Rent": [
+   "[debit] RENT SERVICES INC - 123456789 - 03/15/2023 - $1,200 - CITY A - PAYX-001234",
+   "[debit] THE LAWNCARE CO - 987654321 - 03/18/2023 - $350 - CITY B - PAYX-001789",
+   "[debit] RENTAL PROPERTIES LLC - 1122334455 - 03/22/2023 - $1,000 - CITY C - PAYX-001012"
+  ],
+  "Restaurants": [
+   "debit - FOOD & DRINKS INC 12345 CATERING SERVICES - NEW YORK, NY - REF: FND1234",
+   "credit - RESTAURANT DELIGHT LLC 67890 GASTRONOMY - CHICAGO, IL - REF: RST5678",
+   "debit - INNOCENT BREAD 10111 BAKERY SUPPLIES - PHOENIX, AZ - REF: BAK7890"
+  ],
+  "Shopping": [
+   "[debit] A1 Shopping Mart $45.67",
+   "[debit] B2 PetWorld $23.50",
+   "[debit] C3 TechStore $129.99"
+  ],
+  "Subscription": [
+   "[debit] ATTENTION PAYROLL DEPARTMENT 12345 7890 0987 ATTENTION PAYROLL DEPARTMENT 54321 0987 7654 3210",
+   "[credit] ATTENTION SUBSCRIPTION MANAGEMENT 54321 0987 7654 3210 ATTENTION SUBSCRIPTION MANAGEMENT 65432 0987 7654 3210",
+   "[debit] ATTENTION SERVICES 65432 0987 7654 3210 ATTENTION SERVICES 12345 6789 0987 7654 3210"
+  ],
+  "Transfer": [
+   "[debit] TRANSFER XYZ ELECTRONICS LLC 456 MARKET ST SAN DIEGO CA 92101 $200.00 03/15/2023",
+   "[credit] TRANSFER ABC TEXTILES INC 789 HIGH ST LOS ANGELES CA 90017 $150.00 03/15/2023",
+   "[debit] TRANSFER MNO GROCERIES LLC 321 CENTRAL AVE NEW YORK NY 10001 $350.00 03/16/2023"
+  ],
+  "Transportation": [
+   "[debit] Walmart #12345 2023-04-01 01:02:03 TX City 1234567890 $50.00",
+   "[debit] Amazon Prime 98765 2023-04-01 01:02:04 NY City 0987654321 $15.00",
+   "[debit] Target Store 54321 2023-04-02 01:02:05 IL City 1122334455 $75.00"
+  ],
+  "Travel": [
+   "[debit] AMEX Travel 54321 XYZ Travel Agency, 123 Sunshine Ave, Los Angeles, CA, 90005, Travel booking, 12/15/2023, $350.00",
+   "[credit] BANK OF AMERICA 98765 CBA 1234 Travel Inc., 789 Starlight Blvd, Chicago, IL, 60601, Travel reimbursement, 12/18/2023, $500.00",
+   "[debit] DISCOVER Card 55567 JKL Travel Co., 321 Moonlight Lane, Houston, TX, 77002, Hotel stay, 12/20/2023, $275.00"
+  ],
+  "Utilities": [
+   "[debit] PQR Utilities Services, 123 Main St, Anytown, TX, 20212345, 01/02/2023, 250.00, Utility Bill, City Utilities Department",
+   "[debit] STU Electric Co, 456 Elm St, Anytown, TX, 20212346, 01/03/2023, 120.00, Electric Bill",
+   "[debit] VWX Water Co, 789 Pine St, Anytown, TX, 20212347, 01/04/2023, 35.00, Water Bill"
+  ]
+ }
+}

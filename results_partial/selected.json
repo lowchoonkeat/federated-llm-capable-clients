@@ -1,0 +1,305 @@
+{
+  "selected": {
+    "FED-S": {
+      "lr": 0.003,
+      "rounds": 100
+    },
+    "LOCAL-S": {
+      "lr": 0.001,
+      "rounds": 200
+    },
+    "CEN-S": {
+      "lr": 0.001,
+      "rounds": 20
+    },
+    "FED-SEMI": {
+      "lr": 0.003,
+      "rounds": 200,
+      "tau": 0.9
+    }
+  },
+  "emb_variant": "c",
+  "dev_scores": [
+    {
+      "method": "FED-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 20,
+      "f1": 0.3566247949736418
+    },
+    {
+      "method": "FED-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 50,
+      "f1": 0.40069154521114847
+    },
+    {
+      "method": "FED-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 100,
+      "f1": 0.41477939558640664
+    },
+    {
+      "method": "FED-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 200,
+      "f1": 0.4193051409449998
+    },
+    {
+      "method": "FED-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 20,
+      "f1": 0.3971384201390753
+    },
+    {
+      "method": "FED-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 50,
+      "f1": 0.41522688355894316
+    },
+    {
+      "method": "FED-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 100,
+      "f1": 0.4237707702024607
+    },
+    {
+      "method": "FED-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 200,
+      "f1": 0.42366870657604494
+    },
+    {
+      "method": "LOCAL-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 20,
+      "f1": 0.2485455713401131
+    },
+    {
+      "method": "LOCAL-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 50,
+      "f1": 0.2622772422877264
+    },
+    {
+      "method": "LOCAL-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 100,
+      "f1": 0.2629921942917152
+    },
+    {
+      "method": "LOCAL-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 200,
+      "f1": 0.2646570824241149
+    },
+    {
+      "method": "LOCAL-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 20,
+      "f1": 0.2613813530972054
+    },
+    {
+      "method": "LOCAL-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 50,
+      "f1": 0.26147397909306025
+    },
+    {
+      "method": "LOCAL-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 100,
+      "f1": 0.2622347191160841
+    },
+    {
+      "method": "LOCAL-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 200,
+      "f1": 0.26061737224115195
+    },
+    {
+      "method": "CEN-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 20,
+      "f1": 0.4468340673390222
+    },
+    {
+      "method": "CEN-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 50,
+      "f1": 0.43038336595921783
+    },
+    {
+      "method": "CEN-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 100,
+      "f1": 0.43340148992295413
+    },
+    {
+      "method": "CEN-S",
+      "lr": 0.001,
+      "tau": 0.0,
+      "rounds": 200,
+      "f1": 0.43383740887320466
+    },
+    {
+      "method": "CEN-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 20,
+      "f1": 0.4351144567611166
+    },
+    {
+      "method": "CEN-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 50,
+      "f1": 0.4215971264664411
+    },
+    {
+      "method": "CEN-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 100,
+      "f1": 0.4177487267721332
+    },
+    {
+      "method": "CEN-S",
+      "lr": 0.003,
+      "tau": 0.0,
+      "rounds": 200,
+      "f1": 0.41683161469175123
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.001,
+      "tau": 0.7,
+      "rounds": 50,
+      "f1": 0.3073175173328913
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.001,
+      "tau": 0.7,
+      "rounds": 100,
+      "f1": 0.35606065157035216
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.001,
+      "tau": 0.7,
+      "rounds": 200,
+      "f1": 0.35124747687525226
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.001,
+      "tau": 0.9,
+      "rounds": 50,
+      "f1": 0.3187019143497717
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.001,
+      "tau": 0.9,
+      "rounds": 100,
+      "f1": 0.36696936509138645
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.001,
+      "tau": 0.9,
+      "rounds": 200,
+      "f1": 0.40084358345058957
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.003,
+      "tau": 0.7,
+      "rounds": 50,
+      "f1": 0.4096222535644848
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.003,
+      "tau": 0.7,
+      "rounds": 100,
+      "f1": 0.41788015006451495
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.003,
+      "tau": 0.7,
+      "rounds": 200,
+      "f1": 0.4192160012228683
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.003,
+      "tau": 0.9,
+      "rounds": 50,
+      "f1": 0.41267311594044664
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.003,
+      "tau": 0.9,
+      "rounds": 100,
+      "f1": 0.42706345584795735
+    },
+    {
+      "method": "FED-SEMI",
+      "lr": 0.003,
+      "tau": 0.9,
+      "rounds": 200,
+      "f1": 0.4326170464151494
+    }
+  ],
+  "dev_emb_scores": [
+    {
+      "variant": "a",
+      "f1": 0.2595000705059664
+    },
+    {
+      "variant": "b",
+      "f1": 0.3098277877622347
+    },
+    {
+      "variant": "c",
+      "f1": 0.3224445168048592
+    }
+  ],
+  "hashes": {
+    "PARTIAL_PLAN.md": "fc38ae06df022486aecf9576d70011545a5446a866a9f910aba7836a37519761",
+    "scripts/partial.py": "6327c013d4435fcb751cce0ab417f4e85a9fdb6eb0b11ce2946ee4b90971c9fa",
+    "scripts/partial_report.py": "25eadc606708bd3eca6fc7fbdc196bcc38eaec5d31b975706e7cf7289da41781",
+    "scripts/distill.py": "6871ee854e78d8059b3bca6ffa77f32c22589d331d1cad0e47b0c7ff48697be5",
+    "scripts/distill_report.py": "70ace0c1a29579ae1fe2d3822642d4cd77287b62b0506691306ab73953f2b143",
+    "scripts/control_two_call.py": "6f4b362a28e5aec7eb88d3bdb26389f88325d77c921be56470f3a52021f293a8",
+    "scripts/control_two_call_report.py": "d45bf8e74d0ce7956d95232f34de24309dfba5bc14f4e736d44b8dadabf45bbf",
+    "src": "56ce583a3586e6dffcdda590480aa6d20370b129d64c2ab1a6eedf332f2e8b02",
+    "tables/lt_p1.csv": "3e762737edb5b42325d9b2006fa2c83456109dd07378b024b01f1dd99bf0e086",
+    "tables/lt_p2.csv": "b639d0e6914049adf438f30511cd9639ed06685a941842eeeaf1da85fbed3ec8",
+    "lt_dev rows": "2474270971",
+    "llm/examples.json": "71455d5c6e6d2625cf3d0635d3ebe0c92736a1179accc7f7d7370369e06d32cb"
+  },
+  "frozen_at": "2026-12-27 21:18:06"
+}

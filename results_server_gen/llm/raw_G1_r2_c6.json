@@ -1,0 +1,92 @@
+{
+ "prompt": "G1",
+ "rep": 2,
+ "call": 6,
+ "seed": 8206,
+ "template": "List 30 different example bank transaction descriptions for the category \"{}\". One per line, no numbering.",
+ "batches": [
+  16
+ ],
+ "outputs": [
+  {
+   "class": "Education",
+   "text": "Account credit for tuition fees  \nPayment for college enrollment  \nFees for academic program registration  \nPayment for student loan servicing  \nRefund for overpaid education charges  \nPayment for course materials and supplies  \nFees for academic counseling services  \nPayment for academic advising sessions  \nRefund for cancelled course registration  \nPayment for student activity fees  \nFees for academic probation monitoring  \nPayment for educational technology subscriptions  \nRefund for unused educational credits  \nPayment for academic credit verification  \nFees for academic transcript processing  \nPayment for educational workshops and seminars  \nRefund for academic withdrawal fees  \nPayment for academic credit transfer  \nFees for academic credit audit  \nPayment for academic credit verification  \nRefund for academic credit cancellation  \nPayment for academic credit renewal  \nFees for academic credit review  \nPayment for academic credit endorsement  \nRefund for academic credit expiration  \nPayment for academic credit registration  \nFees for academic credit enrollment  \nPayment for academic credit update",
+   "ended": true
+  },
+  {
+   "class": "Entertainment",
+   "text": "Movie theater ticket  \nConcert ticket  \nStreaming service subscription  \nOnline gaming purchase  \nVideo game download  \nMusic streaming service  \nSports event ticket  \nLive performance ticket  \nStreaming platform payment  \nNetflix subscription  \nAmazon Prime Video payment  \nDisney+ subscription  \nHulu subscription  \nSpotify subscription  \nApple Music subscription  \nTikTok gift card  \nYouTube Premium subscription  \nInstagram subscription  \nFacebook Marketplace payment  \nPodcast subscription  \nNetflix gift card  \nStreaming service monthly fee  \nMovie rental service  \nMusic download  \nOnline course subscription  \nGaming console purchase  \nEntertainment app purchase  \nStreaming service one-time fee  \nEntertainment event ticket  \nEntertainment magazine subscription",
+   "ended": true
+  },
+  {
+   "class": "Groceries",
+   "text": "Aldi grocery delivery  \nLocal grocery store purchase  \nWeekly grocery shopping  \nGrocery delivery from Target  \nGrocery pickup from Whole Foods  \nGrocery shopping at Walmart  \nGrocery delivery from Amazon  \nGrocery purchase at Costco  \nGrocery shopping at Publix  \nGrocery delivery from Safeway  \nGrocery pickup from Kroger  \nGrocery shopping at Trader Joe's  \nGrocery delivery from Albertsons  \nGrocery purchase at Fresh Market  \nGrocery shopping at BJ's Wholesale Club  \nGrocery delivery from CVS Pharmacy  \nGrocery pickup from Sprouts Farmers Market  \nGrocery shopping at Whole Foods  \nGrocery delivery from Kroger  \nGrocery purchase at Albertsons  \nGrocery shopping at Publix  \nGrocery delivery from Target  \nGrocery pickup from Walmart  \nGrocery shopping at Costco  \nGrocery delivery from Amazon  \nGrocery purchase at Safeway  \nGrocery shopping at Fresh Market",
+   "ended": true
+  },
+  {
+   "class": "Healthcare",
+   "text": "Healthcare insurance payment  \nMedical check-up visit  \nPrescription medication refill  \nDental cleaning service  \nEye exam and glasses purchase  \nPhysical therapy session  \nChiropractic adjustment  \nNursing home care charges  \nHome health aide services  \nMedical supply purchase  \nX-ray and diagnostic tests  \nBlood donation service  \nHealth screening test  \nHealthcare provider consultation  \nPharmaceutical company rebate  \nMedical equipment rental  \nHealthcare provider discount  \nHealth insurance premium payment  \nWellness program enrollment  \nTelemedicine consultation  \nMental health therapy session  \nMedical procedure fee  \nHealthcare provider reimbursement  \nMedical travel expense  \nHealthcare provider discount program  \nMedical device purchase  \nHealthcare provider fee  \nHealth insurance claim processing  \nMedical record management service",
+   "ended": true
+  },
+  {
+   "class": "Income",
+   "text": "Salary payment  \nPart-time work earnings  \nFreelance project payment  \nContract work income  \nBonus received from employer  \nCommission from sales  \nRental income from property  \nDividend income from stocks  \nInterest from savings account  \nInvestment returns  \nOnline sale proceeds  \nGift money from family  \nInheritance received  \nChild support payment  \nGovernment grant received  \nScholarship funds  \nVeteran benefits  \nRetirement pension  \nUnemployment benefit  \nChildcare allowance  \nTax refund  \nGrant for education  \nScholarship award  \nBusiness profit from sales  \nRoyalty income from intellectual property  \nGift card value  \nCoupon cash value  \nCharitable donation receipt  \nSavings account interest income",
+   "ended": true
+  },
+  {
+   "class": "Insurance",
+   "text": "Auto insurance premium payment  \nHome insurance renewal payment  \nHealth insurance deductible payment  \nLife insurance policy payment  \nProperty insurance coverage payment  \nTravel insurance premium payment  \nRental car insurance payment  \nCar insurance deductible payment  \nHomeowners insurance payment  \nFire insurance coverage payment  \nDisability insurance premium payment  \nTerm life insurance payment  \nHealth insurance co-payment  \nPet insurance premium payment  \nLiability insurance payment  \nAccidental death and dismemberment insurance  \nGroup insurance premium payment  \nWhole life insurance payment  \nHealth insurance premium payment  \nHealth insurance premium renewal  \nHome insurance claim payment  \nAuto insurance claim payment  \nHealth insurance claim reimbursement  \nLife insurance claim payment  \nTravel insurance claim reimbursement  \nProperty insurance claim payment  \nDisability insurance claim payment  \nHome insurance deductible payment  \nAuto insurance deductible payment  \nHealth insurance deductible payment  \nLife insurance premium payment",
+   "ended": true
+  },
+  {
+   "class": "Mortgage",
+   "text": "Auto loan payment  \nMortgage payment  \nMortgage principal and interest  \nMortgage interest only  \nMortgage escrow payment  \nMortgage payment - principal  \nMortgage payment - interest  \nMortgage payment - taxes  \nMortgage payment - insurance  \nMortgage payment - other  \nMortgage payment - property tax  \nMortgage payment - hazard insurance  \nMortgage payment - PMI  \nMortgage payment - refinancing  \nMortgage payment - payment in full  \nMortgage payment - late fee  \nMortgage payment - prepayment penalty  \nMortgage payment - escrow withdrawal  \nMortgage payment - loan servicing fee  \nMortgage payment - loan origination fee  \nMortgage payment - loan closing cost  \nMortgage payment - loan discount points  \nMortgage payment - loan modification  \nMortgage payment - loan payoff  \nMortgage payment - loan payment plan  \nMortgage payment - loan payment adjustment  \nMortgage payment - loan payment extension  \nMortgage payment - loan payment modification  \nMortgage payment - loan payment deferral  \nMortgage payment - loan payment suspension  \nMortgage payment - loan payment rescheduling  \nMortgage payment - loan payment recalculation",
+   "ended": true
+  },
+  {
+   "class": "Personal Care",
+   "text": "Auto insurance payment  \nHaircut service  \nBeauty salon visit  \nHair dye service  \nNail polish application  \nToothbrush purchase  \nToothpaste purchase  \nDeodorant purchase  \nShampoo purchase  \nConditioner purchase  \nFace mask purchase  \nEyeliner purchase  \nLip balm purchase  \nMascara purchase  \nHair straightener purchase  \nHair clip purchase  \nSkincare product purchase  \nFace cream purchase  \nBody lotion purchase  \nSunscreen purchase  \nHair brush purchase  \nHair comb purchase  \nToothbrush replacement  \nToothpaste replacement  \nDeodorant replacement  \nShampoo replacement  \nConditioner replacement  \nFace mask replacement  \nEyeliner replacement  \nLip balm replacement",
+   "ended": true
+  },
+  {
+   "class": "Rent",
+   "text": "Apartment rent payment  \nMonthly rent for studio apartment  \nRent for 12-month lease  \nSecurity deposit refund  \nRent adjustment for utility inclusion  \nRent payment for second month  \nRental payment for October 2023  \nRent for office space  \nRent for commercial property  \nMonthly rent for apartment in downtown  \nRent payment for November  \nRental charge for apartment  \nRent for furnished apartment  \nRent for luxury condo  \nMonthly rent for apartment complex  \nRent payment for December  \nRent for apartment in suburban area  \nRental payment for January  \nRent for apartment with parking  \nMonthly rent for townhouse  \nRent payment for March  \nRental charge for apartment in city center  \nRent for apartment with amenities  \nRent payment for April  \nRental payment for May  \nRent for apartment in downtown area  \nRent for studio apartment in city  \nRent payment for June  \nRental payment for July",
+   "ended": true
+  },
+  {
+   "class": "Restaurants",
+   "text": "- Dining at a local café  \n- Restaurant meal at a chain restaurant  \n- Lunch at a family-owned restaurant  \n- Dinner at a fine dining establishment  \n- Takeout from a pizza place  \n- Restaurant visit for a business meeting  \n- Coffee and dessert at a café  \n- Restaurant reservation for a special occasion  \n- Late-night dining at a diner  \n- Restaurant meal with friends  \n- Fast food meal at a burger joint  \n- Restaurant outing with coworkers  \n- Restaurant visit for a birthday celebration  \n- Casual dining at a restaurant  \n- Restaurant meal for a group of people  \n- Restaurant outing with family  \n- Restaurant visit for a date night  \n- Restaurant meal at a seafood place  \n- Restaurant visit for a holiday dinner  \n- Restaurant outing with friends  \n- Restaurant meal at a Mexican restaurant  \n- Restaurant visit for a cooking class  \n- Restaurant outing for a weekend getaway  \n- Restaurant meal at a Japanese restaurant  \n- Restaurant visit for a romantic dinner  \n- Restaurant outing for a movie night  \n- Restaurant meal at an Italian restaurant  \n- Restaurant visit for a team-building event  \n- Restaurant outing for a birthday celebration  \n- Restaurant meal at a Thai restaurant  \n- Restaurant visit for a business lunch  \n- Restaurant outing for a casual afternoon meal",
+   "ended": true
+  },
+  {
+   "class": "Shopping",
+   "text": "Amazon Purchase  \nOnline Retailer Transaction  \nElectronics Shopping  \nClothing Store Payment  \nBookstore Transaction  \nGrocery Store Purchase  \nDepartment Store Charge  \nFashion Retail Transaction  \nHome Goods Purchase  \nToy Store Payment  \nBeauty Store Transaction  \nFitness Equipment Purchase  \nSports Equipment Charge  \nOutdoor Gear Purchase  \nPet Supplies Transaction  \nKitchen Appliance Purchase  \nFurniture Store Payment  \nHome Decor Transaction  \nElectronics Retailer Charge  \nFashion Outlet Purchase  \nSeasonal Sale Transaction  \nCoupon-Based Shopping  \nGift Card Purchase  \nSubscription Service Payment  \nDigital Media Purchase  \nRestaurant Dining Charge  \nCafé Purchase  \nCoffee Shop Transaction  \nLocal Store Shopping  \nE-commerce Order  \nOnline Marketplace Transaction",
+   "ended": true
+  },
+  {
+   "class": "Subscription",
+   "text": "Auto insurance payment  \nMonthly Netflix subscription fee  \nSpotify music streaming service payment  \nAdobe Creative Cloud monthly subscription  \nAmazon Prime membership fee  \nSubway restaurant monthly subscription  \nApple Music subscription payment  \nGoogle Workspace subscription renewal  \nMicrosoft 365 subscription charge  \nCloud storage service monthly fee  \nFitness club membership payment  \nStreaming TV service recurring charge  \nE-commerce platform subscription fee  \nOnline course platform monthly payment  \nWeb development tool subscription  \nSoftware as a Service (SaaS) monthly charge  \nVideo conferencing platform subscription  \nOnline banking service renewal  \nDigital media library subscription  \nMobile app subscription renewal  \nOnline learning platform monthly fee  \nRemote work tool subscription payment  \nCloud-based email service charge  \nOnline coaching service recurring payment  \nDigital magazine subscription fee  \nOnline gym membership payment  \nE-book reader subscription charge  \nVirtual event platform subscription  \nOnline therapy service monthly payment  \nDigital newsletter subscription fee",
+   "ended": true
+  },
+  {
+   "class": "Transfer",
+   "text": "Auto Payment - Electricity Bill  \nAuto Payment - Water Bill  \nAuto Payment - Internet Service  \nAuto Payment - Cable TV  \nAuto Payment - Home Insurance  \nAuto Payment - Auto Loan  \nAuto Payment - Credit Card  \nAuto Payment - Rent  \nAuto Payment - Groceries  \nAuto Payment - Utilities  \nAuto Payment - Subscription Service  \nAuto Payment - Medical Insurance  \nAuto Payment - Child Support  \nAuto Payment - Loan Repayment  \nAuto Payment - Debt Payment  \nAuto Payment - Loan Payment  \nAuto Payment - Mortgage Payment  \nAuto Payment - Property Tax  \nAuto Payment - School Fees  \nAuto Payment - Gym Membership  \nAuto Payment - Streaming Service  \nAuto Payment - Charity Donation  \nAuto Payment - Loan Disbursement  \nAuto Payment - Loan Refinance  \nAuto Payment - Loan Consolidation  \nAuto Payment - Loan Modification  \nAuto Payment - Loan Adjustment  \nAuto Payment - Loan Transfer  \nAuto Payment - Loan Reversal  \nAuto Payment - Loan Settlement",
+   "ended": true
+  },
+  {
+   "class": "Transportation",
+   "text": "Airplane ticket purchase  \nRental car payment  \nBus fare payment  \nTrain ticket purchase  \nTaxis and rideshare fees  \nCar insurance premium  \nFuel purchase for personal vehicle  \nPublic transportation monthly pass  \nParking fee at airport  \nCar wash service  \nRoad toll payment  \nVehicle maintenance and repair  \nVehicle registration fee  \nCar loan payment  \nGas station payment  \nCar dealership transaction  \nPublic transit weekly pass  \nBus company payment  \nRide-sharing service charge  \nFuel card transaction  \nCar rental return deposit  \nAirport shuttle service  \nCar maintenance service  \nVehicle depreciation payment  \nCar loan interest payment  \nCar loan principal payment  \nParking fee at city center  \nPublic transportation single ride  \nCar service center visit  \nCar insurance deductible payment",
+   "ended": true
+  },
+  {
+   "class": "Travel",
+   "text": "Airfare purchase  \nHotel reservation  \nTravel insurance premium  \nAirport transfer fee  \nTourist visa application fee  \nRail pass purchase  \nBus ticket for travel  \nTrain ticket for travel  \nPlane ticket for travel  \nCar rental deposit  \nCar rental return  \nTravel agency service fee  \nTravel itinerary printing  \nTravel document stamping  \nTravel cancellation fee  \nTravel booking platform fee  \nTravel guide book purchase  \nTravel souvenir purchase  \nTravel luggage storage fee  \nTravel accommodation deposit  \nTravel accommodation refund  \nTravel luggage check-in fee  \nTravel luggage check-out fee  \nTravel visa processing fee  \nTravel passport renewal fee  \nTravel currency exchange service  \nTravel insurance claim submission  \nTravel group booking fee  \nTravel event ticket purchase  \nTravel package service fee",
+   "ended": true
+  },
+  {
+   "class": "Utilities",
+   "text": "Electricity bill  \nWater bill  \nGas bill  \nTelephone service  \nInternet service  \nCable TV bill  \nHome phone charges  \nMobile phone bill  \nLandline phone service  \nInternet broadband  \nPhone rental charges  \nTV subscription fees  \nCable television charges  \nHome security system payment  \nWater utility charges  \nTrash collection service  \nPublic transportation pass  \nRental car service  \nParking fee  \nCity utility charges  \nWaste disposal service  \nElectricity consumption charges  \nWater usage charges  \nGas consumption charges  \nPhone service maintenance  \nInternet service maintenance  \nTV service maintenance  \nHome security payment  \nUtility company fee  \nPublic utility service charges",
+   "ended": true
+  }
+ ]
+}

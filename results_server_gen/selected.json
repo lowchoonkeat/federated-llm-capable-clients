@@ -1,0 +1,167 @@
+{
+  "per_prompt": {
+    "G1": {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 5,
+      "f1": 0.2943228902580547
+    },
+    "G2": {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 5,
+      "f1": 0.32949007416374115
+    }
+  },
+  "prompt": "G2",
+  "dev_scores": [
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 5,
+      "f1": 0.2943228902580547
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 20,
+      "f1": 0.2544319991576206
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 50,
+      "f1": 0.24074637915586572
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 100,
+      "f1": 0.23798278100854692
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.001,
+      "rounds": 200,
+      "f1": 0.22445534836666167
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 5,
+      "f1": 0.2686183615060117
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 20,
+      "f1": 0.25722961450429077
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 50,
+      "f1": 0.2543848996920393
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 100,
+      "f1": 0.2462242406244369
+    },
+    {
+      "prompt": "G1",
+      "lr": 0.003,
+      "rounds": 200,
+      "f1": 0.24147091545177563
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 5,
+      "f1": 0.32949007416374115
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 20,
+      "f1": 0.32003846390665985
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 50,
+      "f1": 0.31364969356878863
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 100,
+      "f1": 0.3195791428221443
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.001,
+      "rounds": 200,
+      "f1": 0.3162880438369739
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 5,
+      "f1": 0.3243660882236138
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 20,
+      "f1": 0.32005071194072465
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 50,
+      "f1": 0.31575361601619595
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 100,
+      "f1": 0.31376292173890535
+    },
+    {
+      "prompt": "G2",
+      "lr": 0.003,
+      "rounds": 200,
+      "f1": 0.31478549048420684
+    }
+  ],
+  "hashes": {
+    "SERVER_GEN_PLAN.md": "97fd87d77371a6a1eaac3e7117ab3dfe9d67b11597a4fed69d2c1a784471f6cf",
+    "scripts/server_gen.py": "cf000a6042657225e2100b412876dffb3c711b0e4f5805a0929f51e90afb886c",
+    "scripts/server_gen_report.py": "a1917212dec5f71e2ac280ff92bacb154cd7a61f383fd7970572c38e234d73a5",
+    "scripts/partial.py": "6327c013d4435fcb751cce0ab417f4e85a9fdb6eb0b11ce2946ee4b90971c9fa",
+    "scripts/partial_report.py": "25eadc606708bd3eca6fc7fbdc196bcc38eaec5d31b975706e7cf7289da41781",
+    "scripts/distill.py": "6871ee854e78d8059b3bca6ffa77f32c22589d331d1cad0e47b0c7ff48697be5",
+    "scripts/distill_report.py": "70ace0c1a29579ae1fe2d3822642d4cd77287b62b0506691306ab73953f2b143",
+    "scripts/control_two_call.py": "6f4b362a28e5aec7eb88d3bdb26389f88325d77c921be56470f3a52021f293a8",
+    "scripts/control_two_call_report.py": "d45bf8e74d0ce7956d95232f34de24309dfba5bc14f4e736d44b8dadabf45bbf",
+    "src": "56ce583a3586e6dffcdda590480aa6d20370b129d64c2ab1a6eedf332f2e8b02",
+    "results_partial/tables/lt_p1.csv": "3e762737edb5b42325d9b2006fa2c83456109dd07378b024b01f1dd99bf0e086",
+    "results_partial/tables/lt_p2.csv": "b639d0e6914049adf438f30511cd9639ed06685a941842eeeaf1da85fbed3ec8",
+    "results_partial/selected.json": "22cc305808194b83f953078bd5c8742a64f701518ac7fab82664b5b222764fa6",
+    "results_partial/summary.csv": "ff66b47315b2718104ad32e2cd8e9e6d9ed409121792564b70e9ef30b86844e0",
+    "results_partial/preds/judge_*": "f0376d2bb19d67bb1e98283c647608e3fa692c8bc54a40fbf31562bd889d69f0",
+    "llm/syn_G1_r0.json": "be01460ef42a7e1601319777ef5c71a6a6721ebb9938830d131268da5fc19340",
+    "llm/syn_G1_r1.json": "bcc2708752d9d5cf6d569b3c5aeb25cceb38c593248a3bf18e41176614449841",
+    "llm/syn_G1_r2.json": "61938ea3d430b9ca8963908405fdda913065f81e79efc6c16a07fd6ff9b4f344",
+    "llm/syn_G1_r3.json": "86345e9a4f9d1a5be924ff89d43ea504decc15f792733f38cf5149ede97fbe09",
+    "llm/syn_G1_r4.json": "c9f04766252c68f22d6649fcc8fefe36024d096430218740dfccbecece54645d",
+    "llm/syn_G2_r0.json": "f977916e90d3f690bde2f6fa5da12c16ef632e8e7554114237182df2e8478614",
+    "llm/syn_G2_r1.json": "022a18ac4a8ed8ca03adcafc94bca9f6a0bf997c33b7b69f8dd556f653fbafeb",
+    "llm/syn_G2_r2.json": "cf11b4ca5841633198c7142546df731995ed641f3f0ff1cf29f99efe9d7a2a83",
+    "llm/syn_G2_r3.json": "a0594671277c9c72bb9c92f62c2d0cb89519288e32220153d8ac6b3bda601124",
+    "llm/syn_G2_r4.json": "52e2d871121283045c70d2107292746f9ec7a5dfa9e349bdb7f7f7694dfdd404"
+  },
+  "frozen_at": "2026-12-28 08:16:56"
+}

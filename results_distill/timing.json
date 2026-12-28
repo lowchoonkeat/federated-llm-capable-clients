@@ -1,0 +1,7 @@
+{
+  "n": 240,
+  "batch": 24,
+  "device": "NVIDIA GeForce RTX 3060",
+  "llm_cot_ms": 225.9979953368505,
+  "slm_ms": 0.25287667910257977
+}
